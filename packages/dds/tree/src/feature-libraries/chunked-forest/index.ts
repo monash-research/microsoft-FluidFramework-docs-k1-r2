@@ -1,0 +1,31 @@
+/*!
+ * Copyright (c) Microsoft Corporation and contributors. All rights reserved.
+ * Licensed under the MIT License.
+ */
+
+export { uniformChunk, ChunkShape } from "./uniformChunk.js";
+export { type TreeChunk, dummyRoot } from "../../core/index.js";
+export {
+	chunkTree,
+	defaultChunkPolicy,
+	makeTreeChunker,
+	type IChunker,
+	chunkFieldSingle,
+	chunkField,
+	combineChunks,
+} from "./chunkTree.js";
+export { buildChunkedForest } from "./chunkedForest.js";
+export {
+	FieldBatchFormatVersion,
+	type FieldBatch,
+	type FieldBatchCodec,
+	fieldBatchCodecBuilder,
+	type FieldBatchEncodingContext,
+	type IncrementalEncoderDecoder,
+	type ChunkReferenceId,
+	type IncrementalEncodingPolicy,
+	defaultIncrementalEncodingPolicy,
+	type EncodedFieldBatchV1OrV2,
+	type EncodedFieldBatchV2,
+} from "./codec/index.js";
+export { emptyChunk } from "./emptyChunk.js";
