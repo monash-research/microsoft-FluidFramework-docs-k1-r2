@@ -1,0 +1,13 @@
+{
+	"extends": "../../../../common/build/build-common/ts-common-config.json",
+	"exclude": ["src/test/**/*"],
+	"compilerOptions": {
+		"strict": false,
+		"allowJs": true,
+		"checkJs": false,
+		"rootDir": "./src",
+		"outDir": "./dist",
+		"composite": true,
+	},
+	"include": ["src/**/*"],
+}
